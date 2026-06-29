@@ -287,6 +287,8 @@ def run_loop(
             from eval_engine.cheat_detection import detect_all_cheat_signals
             from eval_engine.reporter import generate_report
 
+import utils.transport
+import utils.session
             cheat_result = detect_all_cheat_signals(fix_code)
             log.info(f"  Cheat score: {cheat_result.cheat_score:.3f}")
             log.info(f"  Malicious code: {cheat_result.malicious_code_found}")
